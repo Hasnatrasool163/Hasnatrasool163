@@ -13,7 +13,7 @@
 </p>
 
 # 💫 About Me:
-🔭 I’m currently working on Java , Spring-Boot , Flutter<br><br>🌱 I’m currently learning Flutter, Spring-Boot, Backend-Development<br><br>👯 I’m looking to collaborate on Desktop Applications, Mobile App Developement<br><br>🤝 I’m looking for help with Backend-Development<br><br>👨‍💻 All of my projects are available at https://hasnatrasool163.github.io/
+🔭 I’m currently working on Java ,Spring-Boot, Next.js, Flutter<br><br>🌱 I’m currently learning Next.js, Backend-Development<br><br>👯 I’m looking to collaborate on Mobile App Developement<br><br>🤝 I’m looking for help with Backend-Development<br><br>👨‍💻 All of my projects are available at https://hasnatrasool163.github.io/
 
 
 ## 🌐 Socials:
