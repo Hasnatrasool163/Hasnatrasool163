@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Muhammad Hasnat Rasool</h1>
-<h3 align="center">I am a Java Developer and Database Expert</h3>
+<h3 align="center">I am Full Stack Enginner and Database Expert</h3>
 
 <p align="center">
   LeetCode Problems 
